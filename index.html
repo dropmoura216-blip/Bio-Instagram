@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ComicBlend Bio</title>
+    <!-- Preload Hero Image for instant loading -->
+    <link rel="preload" as="image" href="https://i.postimg.cc/CKqvTx0C/supawork-71d053be40644a2d972a3aa2c7666421.png" fetchpriority="high">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              comic: ['Bangers', 'cursive'],
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              'comic-yellow': '#FFEC3D',
+              'comic-red': '#FF4D4F',
+              'comic-blue': '#40A9FF',
+              'comic-black': '#1f1f1f',
+              'comic-paper': '#FFFDF5',
+            },
+            boxShadow: {
+              'comic': '4px 4px 0px 0px #000000',
+              'comic-hover': '6px 6px 0px 0px #000000',
+              'comic-active': '0px 0px 0px 0px #000000',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Halftone Pattern Generator */
+      .bg-halftone {
+        background-color: #FFFDF5;
+        background-image: radial-gradient(#d1d5db 1.5px, transparent 1.5px);
+        background-size: 20px 20px;
+      }
+      
+      /* Smooth scrolling */
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.561.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-halftone text-comic-black antialiased">
+    <div id="root"></div>
+  </body>
+</html>
